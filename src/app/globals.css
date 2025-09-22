@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 :root {
   --background: #ffffff;
@@ -23,4 +23,50 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
-}
+} */
+
+
+
+    /* <div style={{ padding: "20px", fontFamily: "sans-serif", display: "flex", flexDirection: "column", gap: "10px", maxWidth: "500px" }}>
+      <h2>Create Course</h2>
+
+      <label>Course Title</label>
+      <input value={title} onChange={(e) => setTitle(e.target.value)} style={{ padding: "8px" }}/>
+
+      <label>Description</label>
+      <textarea value={description} onChange={(e) => setDescription(e.target.value)} style={{ padding: "8px" }}/>
+
+      <label>Content</label>
+      <textarea value={content} onChange={(e) => setContent(e.target.value)} style={{ padding: "8px" }}/>
+
+      <div>
+        <button onClick={generateThumbnail} disabled={loading} style={{ padding: "10px", cursor: "pointer" }}>
+          {loading ? "Generating..." : "Generate Thumbnail Preview"}
+        </button>
+      </div>
+
+      {thumbnailUrl && (
+        <div>
+          <p>📷 Thumbnail Preview</p>
+          <img src={thumbnailUrl} alt="Thumbnail" style={{ width: "256px", border: "1px solid #ccc" }} />
+        </div>
+      )}
+
+      <button onClick={createCourse} style={{ padding: "10px", cursor: "pointer", background: "#007bff", color: "white", border: "none" }}>
+        Create Course
+      </button>
+
+
+       <div style={{ marginTop: "30px" }}>
+  <h2>All Courses</h2>
+  {courses.map((c) => (
+    <div key={c.courseId} style={{ marginBottom: "20px" }}>
+      <h3>{c.courseTitle}</h3>
+      <p>{c.courseDescription}</p>
+      {c.thumbnail && (
+        <img src={c.thumbnail} alt="Course Thumbnail" style={{ width: "200px" }} />
+      )}
+    </div>
+  ))}
+</div>
+    </div> */
